@@ -1,3 +1,5 @@
+CoffeeGo Document: https://docs.google.com/spreadsheets/d/1A3uHjYlMlVY4zgikNflsFo-Z7Wh8l4CF9JyPbWHlrOE/edit#gid=0
+
 ***staff.csv***
 
 This file contains all the users that are part of the current session. 
